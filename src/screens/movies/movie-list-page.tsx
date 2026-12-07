@@ -71,7 +71,7 @@ export function MovieListPage() {
   return (
     <main>
       <div className="flex items-center justify-between px-8 pt-6">
-        <h1 className="text-2xl font-bold">지금 인기 있는 영화</h1>
+        <h1 className="text-2xl font-bold">지금 인기 있는 영화(Preview)</h1>
         <label className="flex items-center gap-2 text-sm font-medium">
           정렬
           <select
